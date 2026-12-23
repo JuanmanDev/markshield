@@ -13,13 +13,13 @@
     "release": "semantic-release"
   },
   "dependencies": {
-    "@nuxt/image": "^1.0.0",
+    "@nuxt/image": "^2.2.1",
     "@nuxt/ui": "^2.14.0",
     "@nuxtjs/i18n": "^10.0.0",
     "@nuxtjs/tailwindcss": "^6.11.4",
     "@vueuse/core": "^10.7.0",
     "jspdf": "^2.5.1",
-    "nuxt": "^4.0.0",
+    "nuxt": "^4.7.1",
     "pdfjs-dist": "^4.0.379",
     "vue": "^3.4.0"
   },
